@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Megan DeWitt | Sports Photographer</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Base Styles */
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Inter',sans-serif;background:#fff;color:#111;line-height:1.7;scroll-behavior:smooth;}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:700;}
+a{text-decoration:none;color:inherit;}
+
+/* Header */
+header{position:fixed;top:0;width:100%;background:white;border-bottom:1px solid #eee;display:flex;justify-content:space-between;align-items:center;padding:25px 50px;z-index:1000;transition:0.3s;}
+header.scrolled{box-shadow:0 4px 10px rgba(0,0,0,0.05);}
+header h1{font-size:20px;letter-spacing:1px;}
+nav a{margin-left:35px;font-weight:500;transition:0.3s;}
+nav a:hover{opacity:0.6;}
+
+/* Hero */
+.hero{height:90vh;display:flex;align-items:center;justify-content:center;text-align:center;background:#f5f5f5;margin-top:90px;}
+.hero h2{font-size:64px;}
+.hero p{font-size:20px;font-weight:300;}
+.hero a.cta{margin-top:20px;display:inline-block;padding:16px 40px;border:2px solid black;color:black;transition:0.4s;letter-spacing:1px;font-weight:500;}
+.hero a.cta:hover{background:black;color:white;transform:scale(1.05);}
+
+/* Sections */
+section{padding:120px 50px;}
+.section-title{text-align:center;font-size:42px;margin-bottom:60px;}
+.statement{max-width:900px;margin:auto;text-align:center;font-size:20px;}
+
+/* Services */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;text-align:center;}
+.service-box{padding:40px;border:1px solid #eaeaea;transition:transform 0.3s;}
+.service-box:hover{transform:translateY(-8px);}
+.service-box h4{margin-bottom:15px;font-size:22px;}
+
+/* Pricing */
+.pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:40px;text-align:center;}
+.price-box{border:1px solid #eaeaea;padding:40px;transition:transform 0.3s;}
+.price-box:hover{transform:translateY(-8px);}
+.price-box h4{margin-bottom:15px;font-size:22px;}
+.price-box p{margin-bottom:10px;font-size:16px;}
+.price-box span{font-weight:700;font-size:18px;display:block;margin-top:10px;color:#111;}
+
+/* Contact */
+.contact{text-align:center;}
+
+/* Footer */
+footer{padding:60px;text-align:center;font-size:14px;border-top:1px solid #eee;}
+
+/* Scroll Animations */
+[data-animate]{opacity:0;transform:translateY(25px);transition:.75s;}
+[data-animate].active{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Megan DeWitt</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#photography">Photography</a>
+    <a href="#work">Portfolio</a>
+    <a href="#services">Services</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+  <div>
+    <h2>Defining Moments in Motion</h2>
+    <p>Capturing the energy, emotion, and intensity of sports through photography.</p>
+    <a href="#contact" class="cta">Book a Session</a>
+  </div>
+</div>
+
+<!-- About Me -->
+<section id="about">
+  <h2 class="section-title">About Megan</h2>
+  <div class="statement" data-animate>
+    <p>I’ve always wanted to be an international photographer, and my ultimate goal is capturing the NFL sidelines. Football has been a huge part of my life, so combining it with photography feels natural.</p>
+    <p>I started shooting high school football as soon as I entered high school. At first, I often got so caught up in the play that I forgot to take the shot. But over time, I learned to anticipate the game, predict where the action would happen, and capture moments that truly tell the story.</p>
+    <p>Outside of photography, I have other passions: music, dance, fishing, and long drives with good music. These interests fuel my creativity, influence how I see the world, and shape how I tell stories through my photography.</p>
+  </div>
+</section>
+
+<!-- Photography Philosophy -->
+<section id="photography">
+  <h2 class="section-title">My Photography</h2>
+  <div class="statement" data-animate>
+    <p>My photography has never stayed in one lane. One week, I’m shooting sports under bright stadium lights. The next, I’m capturing the fine details of a car, collaborating in a portrait session, or getting close to reveal the world in unique ways. Each type challenges me differently and pushes me to see the world in new ways.</p>
+    <p>Sports are where my heart is. The unpredictability, energy, and emotion make every moment exciting. Football is my favorite — I know the flow of the game, the subtle momentum shifts, and where the defining moments will appear. I photograph not just what happens, but how it feels.</p>
+  </div>
+</section>
+
+<!-- Portfolio -->
+<section id="work">
+  <h2 class="section-title">Portfolio</h2>
+  <div class="statement" data-animate>
+    <p>Explore my full portfolio <a href="https://sites.google.com/student.nisdtx.org/megandewitt?usp=sharing" target="_blank" style="font-weight:600;color:black;border-bottom:1px solid black;">here</a>.</p>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+  <h2 class="section-title">Services</h2>
+  <div class="services" data-animate>
+    <div class="service-box">
+      <h4>Game Coverage</h4>
+      <p>Full event coverage capturing key plays, emotion, and defining moments.</p>
+    </div>
+    <div class="service-box">
+      <h4>Portrait Sessions</h4>
+      <p>Professional and creative portraits tailored to your style and vision.</p>
+    </div>
+    <div class="service-box">
+      <h4>Creative Projects</h4>
+      <p>Multiple exposure and experimental photography to showcase motion and emotion.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section id="pricing">
+  <h2 class="section-title">Pricing</h2>
+  <div class="pricing" data-animate>
+    <div class="price-box">
+      <h4>Sports Game Coverage</h4>
+      <p>Single Game (2 hours)</p>
+      <span>$300</span>
+      <p>Extended Coverage (3–5 hours)</p>
+      <span>$450 – $650</span>
+      <p>Season Package</p>
+      <span>Starting at $1,200</span>
+    </div>
+    <div class="price-box">
+      <h4>Athlete & Portrait Sessions</h4>
+      <p>Individual Athlete</p>
+      <span>$350</span>
+      <p>Senior Athlete Session</p>
+      <span>$500</span>
+      <p>Portrait Session</p>
+      <span>$300</span>
+    </div>
+    <div class="price-box">
+      <h4>Creative & Specialty</h4>
+      <p>Multiple Exposure Shoot</p>
+      <span>$450 – $700</span>
+      <p>Editorial / Brand Projects</p>
+      <span>$600+</span>
+      <p>Rush Delivery</p>
+      <span>+$150</span>
+    </div>
+  </div>
+</section>
+
+<!-- Contact Sheet -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Work With Me</h2>
+  <p>Available for sports coverage, portraits, creative projects, and collaborations.</p>
+  <div style="margin-top:20px;border:1px solid #eaeaea;padding:20px;max-width:400px;margin-left:auto;margin-right:auto;border-radius:8px;">
+    <h4>Contact Info</h4>
+    <p>Email: <a href="mailto:photographyofriddles@gmail.com">photographyofriddles@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  2013 Megan DeWitt Photography
+</footer>
+
+<script>
+// Scroll animations
+window.addEventListener("scroll",()=>{
+  document.querySelectorAll("[data-animate]").forEach(el=>{
+    if(el.getBoundingClientRect().top < window.innerHeight - 100){
+      el.classList.add("active");
+    }
+  });
+  const header = document.querySelector('header');
+  if(window.scrollY > 50) header.classList.add('scrolled');
+  else header.classList.remove('scrolled');
+});
+</script>
+
+</body>
+</html>
